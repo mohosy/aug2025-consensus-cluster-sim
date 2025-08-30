@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consensus Cluster Sim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Consensus Cluster Sim</h1>
+      <p>Raft-inspired distributed consensus simulator with elections, heartbeats, and log replication.</p>
+    </header>
+
+    <section class="toolbar">
+      <button id="step">Step Tick</button>
+      <button id="play">Play</button>
+      <button id="pause">Pause</button>
+      <button id="newCluster">Reset Cluster</button>
+      <button id="append">Append Client Command</button>
+      <button id="partition">Toggle Partition Leader</button>
+      <span id="tickLabel">Tick: 0</span>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>Cluster Graph</h2>
+        <canvas id="cluster" width="980" height="520"></canvas>
+      </article>
+
+      <article>
+        <h2>Node States</h2>
+        <div id="stateTable"></div>
+      </article>
+
+      <article>
+        <h2>Event Log</h2>
+        <pre id="log"></pre>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
